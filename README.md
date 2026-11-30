@@ -96,9 +96,17 @@ The default script configuration uses:
 
 ## Citation
 
-If you use this repository, please cite the SAMIX paper. Final BibTeX metadata
-will be added in the public release.
+If you use this repository, please cite the SAMIX paper.
 
+```bibtex
+@inproceedings{hu2026samix,
+  title={Samix: Reinforcing sam2 with semantic adapter and reference selecting policy for mix-supervised segmentation},
+  author={Hu, Qiang and Wei, Jiajie and Yi, Zhenyu and Yan, Zhifen and Guo, Yingjie and Shi, Hongkuan and Ji, Ge-Peng and Li, Qiang and Wang, Zhiwei},
+  booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition},
+  pages={17948--17958},
+  year={2026}
+}
+```
 
 ## AI Contributor
 
